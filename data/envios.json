@@ -1,6 +1,2967 @@
 [
-  { "id": "TRX-2048", "destinatario": "Mariana López", "direccion": "Av. Insurgentes Sur 1458, CDMX", "zonaId": "zona-sur", "repartidorId": "rep-01", "estado": "en_riesgo", "ventanaEntrega": "14:00–16:00", "eventos": [{ "id": "ev-01", "fecha": "2026-12-09T13:42:00-06:00", "tipo": "demora", "descripcion": "Sin movimiento por 28 minutos" }], "resultadoScore": { "puntaje": 86, "nivel": "alto", "senales": [{ "tipo": "inactividad", "descripcion": "Sin movimiento por 28 minutos", "peso": 32, "detectadaEn": "2026-12-09T13:42:00-06:00" }], "actualizadoEn": "2026-12-09T13:42:00-06:00" }, "accionesSugeridas": [{ "id": "acc-01", "titulo": "Contactar al repartidor", "descripcion": "Confirmar ubicación y causa de la demora.", "prioridad": "alto", "canal": "llamada" }] },
-  { "id": "TRX-2052", "destinatario": "Carlos Méndez", "direccion": "Calle Lago Zurich 245, CDMX", "zonaId": "zona-centro", "repartidorId": "rep-02", "estado": "en_camino", "ventanaEntrega": "15:00–17:00", "eventos": [{ "id": "ev-02", "fecha": "2026-12-09T13:51:00-06:00", "tipo": "trafico", "descripcion": "Congestión alta en ruta" }], "resultadoScore": { "puntaje": 58, "nivel": "medio", "senales": [{ "tipo": "trafico", "descripcion": "Congestión alta en ruta", "peso": 20, "detectadaEn": "2026-12-09T13:51:00-06:00" }], "actualizadoEn": "2026-12-09T13:51:00-06:00" }, "accionesSugeridas": [{ "id": "acc-02", "titulo": "Enviar aviso preventivo", "descripcion": "Informar al destinatario sobre un posible ajuste de horario.", "prioridad": "medio", "canal": "whatsapp" }] },
-  { "id": "TRX-2057", "destinatario": "Sofía Ramírez", "direccion": "Col. Del Valle, CDMX", "zonaId": "zona-sur", "repartidorId": "rep-03", "estado": "en_camino", "ventanaEntrega": "15:30–17:30", "eventos": [{ "id": "ev-03", "fecha": "2026-12-09T13:56:00-06:00", "tipo": "avance", "descripcion": "En ruta, avance normal" }], "resultadoScore": { "puntaje": 18, "nivel": "normal", "senales": [], "actualizadoEn": "2026-12-09T13:56:00-06:00" }, "accionesSugeridas": [] },
-  { "id": "TRX-2061", "destinatario": "Andrés Torres", "direccion": "Roma Norte, CDMX", "zonaId": "zona-centro", "repartidorId": "rep-02", "estado": "pendiente", "ventanaEntrega": "16:00–18:00", "eventos": [], "resultadoScore": { "puntaje": 72, "nivel": "alto", "senales": [{ "tipo": "ventana", "descripcion": "La ventana de entrega está próxima", "peso": 28, "detectadaEn": "2026-12-09T13:58:00-06:00" }], "actualizadoEn": "2026-12-09T13:58:00-06:00" }, "accionesSugeridas": [{ "id": "acc-03", "titulo": "Asignar seguimiento", "descripcion": "Revisar el primer evento de ruta y confirmar salida.", "prioridad": "alto", "canal": "coordinador" }] }
+  {
+    "id": "RP-000123",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Ariadna Solís",
+    "destinatarioTelefono": "+52 33 5550 2000",
+    "direccion": "Calle Pedro Moreno 684, Col. Americana, Guadalajara",
+    "lat": 20.6751,
+    "lng": -103.3561,
+    "zonaId": "zona-gdl-centro",
+    "repartidorId": "rep-01",
+    "estado": "en_riesgo",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-10T01:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000123-ev-1",
+        "fecha": "2026-12-09T07:00:00.000Z",
+        "timestamp": "2026-12-09T07:00:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Ingreso al hub de distribución; sin escaneo posterior desde entonces.",
+        "latitud": 20.6767,
+        "longitud": -103.3475,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6767,
+          "lng": -103.3475
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 78,
+      "nivel": "alto",
+      "senales": [
+        {
+          "tipo": "inactividad",
+          "descripcion": "Sin escaneo durante 14 horas y promesa para hoy.",
+          "peso": 78,
+          "detectadaEn": "2026-12-09T07:00:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T07:00:00.000Z"
+    },
+    "accionesSugeridas": [
+      {
+        "id": "RP-000123-accion",
+        "titulo": "Dar seguimiento prioritario",
+        "descripcion": "Verificar el estado con el repartidor y actualizar al destinatario.",
+        "prioridad": "alto",
+        "canal": "coordinador"
+      }
+    ]
+  },
+  {
+    "id": "RP-000124",
+    "seller": "Casa Nopal",
+    "destinatario": "Mateo Pineda",
+    "destinatarioTelefono": "+52 33 5550 2001",
+    "direccion": "Av. Juárez 412, Zona Centro, Guadalajara",
+    "lat": 20.6748,
+    "lng": -103.3459,
+    "zonaId": "zona-gdl-centro",
+    "repartidorId": "rep-02",
+    "estado": "entregado",
+    "ventanaEntrega": "12:00–15:00",
+    "promesaEntrega": "2026-12-09T22:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000124-ev-1",
+        "fecha": "2026-12-09T16:50:00.000Z",
+        "timestamp": "2026-12-09T16:50:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete recibido en hub.",
+        "latitud": 20.6767,
+        "longitud": -103.3475,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6767,
+          "lng": -103.3475
+        }
+      },
+      {
+        "id": "RP-000124-ev-2",
+        "fecha": "2026-12-09T18:30:00.000Z",
+        "timestamp": "2026-12-09T18:30:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Repartidor inició recorrido.",
+        "latitud": 20.6718,
+        "longitud": -103.3489,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6718,
+          "lng": -103.3489
+        }
+      },
+      {
+        "id": "RP-000124-ev-3",
+        "fecha": "2026-12-09T20:40:00.000Z",
+        "timestamp": "2026-12-09T20:40:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega registrada; ubicación de cierre a aproximadamente 400 m del domicilio.",
+        "latitud": 20.678,
+        "longitud": -103.3433,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 12,
+          "lat": 20.678,
+          "lng": -103.3433
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 82,
+      "nivel": "alto",
+      "senales": [
+        {
+          "tipo": "entrega_dudosa",
+          "descripcion": "Entrega sin evidencia suficiente y geolocalización distante.",
+          "peso": 82,
+          "detectadaEn": "2026-12-09T20:40:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:40:00.000Z"
+    },
+    "accionesSugeridas": [
+      {
+        "id": "RP-000124-accion",
+        "titulo": "Dar seguimiento prioritario",
+        "descripcion": "Verificar el estado con el repartidor y actualizar al destinatario.",
+        "prioridad": "alto",
+        "canal": "coordinador"
+      }
+    ]
+  },
+  {
+    "id": "RP-000125",
+    "seller": "Mercado del Centro",
+    "destinatario": "Valeria Ochoa",
+    "destinatarioTelefono": "+52 33 5550 2002",
+    "direccion": "Calle Libertad 1532, Col. Americana, Guadalajara",
+    "lat": 20.6712,
+    "lng": -103.3594,
+    "zonaId": "zona-gdl-centro",
+    "repartidorId": "rep-01",
+    "estado": "en_riesgo",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-09T23:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000125-ev-1",
+        "fecha": "2026-12-09T16:00:00.000Z",
+        "timestamp": "2026-12-09T16:00:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete recibido en hub.",
+        "latitud": 20.6767,
+        "longitud": -103.3475,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6767,
+          "lng": -103.3475
+        }
+      },
+      {
+        "id": "RP-000125-ev-2",
+        "fecha": "2026-12-09T17:40:00.000Z",
+        "timestamp": "2026-12-09T17:40:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Salida a ruta confirmada.",
+        "latitud": 20.6652,
+        "longitud": -103.3634,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6652,
+          "lng": -103.3634
+        }
+      },
+      {
+        "id": "RP-000125-ev-3",
+        "fecha": "2026-12-09T19:15:00.000Z",
+        "timestamp": "2026-12-09T19:15:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "No se localizó al destinatario.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6712,
+          "lng": -103.3594
+        }
+      },
+      {
+        "id": "RP-000125-ev-4",
+        "fecha": "2026-12-09T19:50:00.000Z",
+        "timestamp": "2026-12-09T19:50:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "Segundo intento sin respuesta.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6712,
+          "lng": -103.3594
+        }
+      },
+      {
+        "id": "RP-000125-ev-q1",
+        "fecha": "2026-12-09T19:10:00.000Z",
+        "timestamp": "2026-12-09T19:10:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "El destinatario consultó el rastreo.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6712,
+          "lng": -103.3594,
+          "origen": "portal_cliente"
+        }
+      },
+      {
+        "id": "RP-000125-ev-q2",
+        "fecha": "2026-12-09T19:35:00.000Z",
+        "timestamp": "2026-12-09T19:35:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "El destinatario consultó el rastreo.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6712,
+          "lng": -103.3594,
+          "origen": "portal_cliente"
+        }
+      },
+      {
+        "id": "RP-000125-ev-q3",
+        "fecha": "2026-12-09T20:00:00.000Z",
+        "timestamp": "2026-12-09T20:00:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "El destinatario consultó el rastreo.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6712,
+          "lng": -103.3594,
+          "origen": "portal_cliente"
+        }
+      },
+      {
+        "id": "RP-000125-ev-q4",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "El destinatario consultó el rastreo.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6712,
+          "lng": -103.3594,
+          "origen": "portal_cliente"
+        }
+      },
+      {
+        "id": "RP-000125-ev-s1",
+        "fecha": "2026-12-09T20:48:00.000Z",
+        "timestamp": "2026-12-09T20:48:00.000Z",
+        "tipo": "clic_soporte",
+        "descripcion": "El destinatario abrió el canal de soporte.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6712,
+          "lng": -103.3594,
+          "canal": "centro_ayuda"
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 86,
+      "nivel": "alto",
+      "senales": [
+        {
+          "tipo": "frustracion",
+          "descripcion": "Dos intentos fallidos y cuatro consultas recientes.",
+          "peso": 86,
+          "detectadaEn": "2026-12-09T20:48:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:48:00.000Z"
+    },
+    "accionesSugeridas": [
+      {
+        "id": "RP-000125-accion",
+        "titulo": "Dar seguimiento prioritario",
+        "descripcion": "Verificar el estado con el repartidor y actualizar al destinatario.",
+        "prioridad": "alto",
+        "canal": "coordinador"
+      }
+    ]
+  },
+  {
+    "id": "RP-000126",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Bruno Esquivel",
+    "destinatarioTelefono": "+52 33 5550 2003",
+    "direccion": "Calle Garibaldi 928, Col. Artesanos, Guadalajara",
+    "lat": 20.6823,
+    "lng": -103.3421,
+    "zonaId": "zona-gdl-centro",
+    "repartidorId": "rep-02",
+    "estado": "en_riesgo",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-10T00:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000126-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.6767,
+        "longitud": -103.3475,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6767,
+          "lng": -103.3475
+        }
+      },
+      {
+        "id": "RP-000126-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.674300000000002,
+        "longitud": -103.3481,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.674300000000002,
+          "lng": -103.3481
+        }
+      },
+      {
+        "id": "RP-000126-ev-3",
+        "fecha": "2026-12-09T19:22:00.000Z",
+        "timestamp": "2026-12-09T19:22:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "Primer intento de entrega sin éxito; requiere seguimiento.",
+        "latitud": 20.6823,
+        "longitud": -103.3421,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6823,
+          "lng": -103.3421
+        }
+      },
+      {
+        "id": "RP-000126-ev-4",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "Consulta reciente del estado del envío.",
+        "latitud": 20.6823,
+        "longitud": -103.3421,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6823,
+          "lng": -103.3421
+        }
+      },
+      {
+        "id": "RP-000126-ev-5",
+        "fecha": "2026-12-09T20:42:00.000Z",
+        "timestamp": "2026-12-09T20:42:00.000Z",
+        "tipo": "clic_soporte",
+        "descripcion": "Solicitud de ayuda desde el rastreo.",
+        "latitud": 20.6823,
+        "longitud": -103.3421,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6823,
+          "lng": -103.3421
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 90,
+      "nivel": "alto",
+      "senales": [
+        {
+          "tipo": "intento_fallido",
+          "descripcion": "Incidencia de entrega que requiere revisión prioritaria.",
+          "peso": 90,
+          "detectadaEn": "2026-12-09T20:42:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:42:00.000Z"
+    },
+    "accionesSugeridas": [
+      {
+        "id": "RP-000126-accion",
+        "titulo": "Dar seguimiento prioritario",
+        "descripcion": "Verificar el estado con el repartidor y actualizar al destinatario.",
+        "prioridad": "alto",
+        "canal": "coordinador"
+      }
+    ]
+  },
+  {
+    "id": "RP-000127",
+    "seller": "Casa Nopal",
+    "destinatario": "Camila Duarte",
+    "destinatarioTelefono": "+52 33 5550 2004",
+    "direccion": "Av. Hidalgo 1775, Col. Ladrón de Guevara, Guadalajara",
+    "lat": 20.6861,
+    "lng": -103.3662,
+    "zonaId": "zona-gdl-centro",
+    "repartidorId": "rep-01",
+    "estado": "en_riesgo",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-10T01:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000127-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.6767,
+        "longitud": -103.3475,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6767,
+          "lng": -103.3475
+        }
+      },
+      {
+        "id": "RP-000127-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.6781,
+        "longitud": -103.3722,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6781,
+          "lng": -103.3722
+        }
+      },
+      {
+        "id": "RP-000127-ev-3",
+        "fecha": "2026-12-09T19:21:00.000Z",
+        "timestamp": "2026-12-09T19:21:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "Primer intento de entrega sin éxito; requiere seguimiento.",
+        "latitud": 20.6861,
+        "longitud": -103.3662,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6861,
+          "lng": -103.3662
+        }
+      },
+      {
+        "id": "RP-000127-ev-4",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "Consulta reciente del estado del envío.",
+        "latitud": 20.6861,
+        "longitud": -103.3662,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6861,
+          "lng": -103.3662
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 78,
+      "nivel": "alto",
+      "senales": [
+        {
+          "tipo": "sin_confirmacion",
+          "descripcion": "Paquete en ruta con confirmación pendiente.",
+          "peso": 78,
+          "detectadaEn": "2026-12-09T20:25:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": [
+      {
+        "id": "RP-000127-accion",
+        "titulo": "Dar seguimiento prioritario",
+        "descripcion": "Verificar el estado con el repartidor y actualizar al destinatario.",
+        "prioridad": "alto",
+        "canal": "coordinador"
+      }
+    ]
+  },
+  {
+    "id": "RP-000128",
+    "seller": "Mercado del Centro",
+    "destinatario": "Iker Zamora",
+    "destinatarioTelefono": "+52 33 5550 2005",
+    "direccion": "Calle Pavo 221, Zona Centro, Guadalajara",
+    "lat": 20.6704,
+    "lng": -103.3501,
+    "zonaId": "zona-gdl-centro",
+    "repartidorId": "rep-02",
+    "estado": "en_riesgo",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T02:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000128-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.6767,
+        "longitud": -103.3475,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6767,
+          "lng": -103.3475
+        }
+      },
+      {
+        "id": "RP-000128-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.6624,
+        "longitud": -103.3561,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6624,
+          "lng": -103.3561
+        }
+      },
+      {
+        "id": "RP-000128-ev-3",
+        "fecha": "2026-12-09T19:20:00.000Z",
+        "timestamp": "2026-12-09T19:20:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "Primer intento de entrega sin éxito; requiere seguimiento.",
+        "latitud": 20.6704,
+        "longitud": -103.3501,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6704,
+          "lng": -103.3501
+        }
+      },
+      {
+        "id": "RP-000128-ev-4",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "Consulta reciente del estado del envío.",
+        "latitud": 20.6704,
+        "longitud": -103.3501,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6704,
+          "lng": -103.3501
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 82,
+      "nivel": "alto",
+      "senales": [
+        {
+          "tipo": "incidencia_repartidor",
+          "descripcion": "Historial reciente de incidencias del operador.",
+          "peso": 82,
+          "detectadaEn": "2026-12-09T20:25:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": [
+      {
+        "id": "RP-000128-accion",
+        "titulo": "Dar seguimiento prioritario",
+        "descripcion": "Verificar el estado con el repartidor y actualizar al destinatario.",
+        "prioridad": "alto",
+        "canal": "coordinador"
+      }
+    ]
+  },
+  {
+    "id": "RP-000129",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Natalia Ríos",
+    "destinatarioTelefono": "+52 33 5550 2006",
+    "direccion": "Av. Patria 1890, Col. Jardines Universidad, Zapopan",
+    "lat": 20.7038,
+    "lng": -103.4147,
+    "zonaId": "zona-zapopan-norte",
+    "repartidorId": "rep-03",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-10T00:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000129-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.7412,
+        "longitud": -103.4058,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7412,
+          "lng": -103.4058
+        }
+      },
+      {
+        "id": "RP-000129-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.695800000000002,
+        "longitud": -103.4207,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.695800000000002,
+          "lng": -103.4207
+        }
+      },
+      {
+        "id": "RP-000129-ev-3",
+        "fecha": "2026-12-09T19:40:00.000Z",
+        "timestamp": "2026-12-09T19:40:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "No se pudo completar la entrega en el primer intento.",
+        "latitud": 20.7038,
+        "longitud": -103.4147,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7038,
+          "lng": -103.4147
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 49,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "ruta_cargada",
+          "descripcion": "Carga de ruta y ventana de entrega ajustada.",
+          "peso": 49,
+          "detectadaEn": "2026-12-09T19:40:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T19:40:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000130",
+    "seller": "Casa Nopal",
+    "destinatario": "Santiago Meza",
+    "destinatarioTelefono": "+52 33 5550 2007",
+    "direccion": "Calle Santa Esther 143, Col. Santa Margarita, Zapopan",
+    "lat": 20.7332,
+    "lng": -103.4259,
+    "zonaId": "zona-zapopan-norte",
+    "repartidorId": "rep-03",
+    "estado": "entregado",
+    "ventanaEntrega": "12:00–15:00",
+    "promesaEntrega": "2026-12-10T01:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000130-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.7412,
+        "longitud": -103.4058,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7412,
+          "lng": -103.4058
+        }
+      },
+      {
+        "id": "RP-000130-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7252,
+        "longitud": -103.4319,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7252,
+          "lng": -103.4319
+        }
+      },
+      {
+        "id": "RP-000130-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7332,
+        "longitud": -103.4259,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 96,
+          "lat": 20.7332,
+          "lng": -103.4259
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 54,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "zona_historial",
+          "descripcion": "Zona con tasa histórica de incidencias elevada.",
+          "peso": 54,
+          "detectadaEn": "2026-12-09T20:25:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000131",
+    "seller": "Mercado del Centro",
+    "destinatario": "Paula Castañeda",
+    "destinatarioTelefono": "+52 33 5550 2008",
+    "direccion": "Av. Valle de Atemajac 2280, Col. La Tuzanía, Zapopan",
+    "lat": 20.7394,
+    "lng": -103.4381,
+    "zonaId": "zona-zapopan-norte",
+    "repartidorId": "rep-03",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T02:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000131-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.7412,
+        "longitud": -103.4058,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7412,
+          "lng": -103.4058
+        }
+      },
+      {
+        "id": "RP-000131-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7314,
+        "longitud": -103.4441,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7314,
+          "lng": -103.4441
+        }
+      },
+      {
+        "id": "RP-000131-ev-3",
+        "fecha": "2026-12-09T19:40:00.000Z",
+        "timestamp": "2026-12-09T19:40:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "No se pudo completar la entrega en el primer intento.",
+        "latitud": 20.7394,
+        "longitud": -103.4381,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7394,
+          "lng": -103.4381
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 59,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "ruta_cargada",
+          "descripcion": "Carga de ruta y ventana de entrega ajustada.",
+          "peso": 59,
+          "detectadaEn": "2026-12-09T19:40:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T19:40:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000132",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Leonardo Figueroa",
+    "destinatarioTelefono": "+52 33 5550 2009",
+    "direccion": "Calle Servidor Público 112, Col. Puerta del Valle, Zapopan",
+    "lat": 20.7463,
+    "lng": -103.4122,
+    "zonaId": "zona-zapopan-norte",
+    "repartidorId": "rep-03",
+    "estado": "entregado",
+    "ventanaEntrega": "12:00–15:00",
+    "promesaEntrega": "2026-12-10T03:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000132-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.7412,
+        "longitud": -103.4058,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7412,
+          "lng": -103.4058
+        }
+      },
+      {
+        "id": "RP-000132-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.738300000000002,
+        "longitud": -103.4182,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.738300000000002,
+          "lng": -103.4182
+        }
+      },
+      {
+        "id": "RP-000132-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7463,
+        "longitud": -103.4122,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 118,
+          "lat": 20.7463,
+          "lng": -103.4122
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 64,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "intento_fallido",
+          "descripcion": "Un intento de entrega no completado.",
+          "peso": 64,
+          "detectadaEn": "2026-12-09T20:25:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000133",
+    "seller": "Casa Nopal",
+    "destinatario": "Mía Beltrán",
+    "destinatarioTelefono": "+52 33 5550 2010",
+    "direccion": "Av. Federalistas 1560, Col. La Cima, Zapopan",
+    "lat": 20.7527,
+    "lng": -103.4316,
+    "zonaId": "zona-zapopan-norte",
+    "repartidorId": "rep-03",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-09T23:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000133-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.7412,
+        "longitud": -103.4058,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7412,
+          "lng": -103.4058
+        }
+      },
+      {
+        "id": "RP-000133-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7447,
+        "longitud": -103.4376,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7447,
+          "lng": -103.4376
+        }
+      },
+      {
+        "id": "RP-000133-ev-3",
+        "fecha": "2026-12-09T19:40:00.000Z",
+        "timestamp": "2026-12-09T19:40:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "No se pudo completar la entrega en el primer intento.",
+        "latitud": 20.7527,
+        "longitud": -103.4316,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7527,
+          "lng": -103.4316
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 44,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "ruta_cargada",
+          "descripcion": "Carga de ruta y ventana de entrega ajustada.",
+          "peso": 44,
+          "detectadaEn": "2026-12-09T19:40:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T19:40:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000134",
+    "seller": "Mercado del Centro",
+    "destinatario": "Damián Rocha",
+    "destinatarioTelefono": "+52 33 5550 2011",
+    "direccion": "Calle Arco de la Estrella 512, Col. Arcos de Zapopan",
+    "lat": 20.7591,
+    "lng": -103.3978,
+    "zonaId": "zona-zapopan-norte",
+    "repartidorId": "rep-03",
+    "estado": "entregado",
+    "ventanaEntrega": "12:00–15:00",
+    "promesaEntrega": "2026-12-10T00:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000134-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 20.7412,
+        "longitud": -103.4058,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7412,
+          "lng": -103.4058
+        }
+      },
+      {
+        "id": "RP-000134-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7511,
+        "longitud": -103.4038,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7511,
+          "lng": -103.4038
+        }
+      },
+      {
+        "id": "RP-000134-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7591,
+        "longitud": -103.3978,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 85,
+          "lat": 20.7591,
+          "lng": -103.3978
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 49,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "zona_historial",
+          "descripcion": "Zona con tasa histórica de incidencias elevada.",
+          "peso": 49,
+          "detectadaEn": "2026-12-09T20:25:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000135",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Regina Tapia",
+    "destinatarioTelefono": "+52 55 5550 2012",
+    "direccion": "Av. Tláhuac 5380, Col. Los Olivos, Iztapalapa, CDMX",
+    "lat": 19.3034,
+    "lng": -99.0618,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-10T01:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000135-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000135-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.2954,
+        "longitud": -99.0678,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.2954,
+          "lng": -99.0678
+        }
+      },
+      {
+        "id": "RP-000135-ev-3",
+        "fecha": "2026-12-09T19:40:00.000Z",
+        "timestamp": "2026-12-09T19:40:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "No se pudo completar la entrega en el primer intento.",
+        "latitud": 19.3034,
+        "longitud": -99.0618,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3034,
+          "lng": -99.0618
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 54,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "ruta_cargada",
+          "descripcion": "Carga de ruta y ventana de entrega ajustada.",
+          "peso": 54,
+          "detectadaEn": "2026-12-09T19:40:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T19:40:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000136",
+    "seller": "Casa Nopal",
+    "destinatario": "Julián Ponce",
+    "destinatarioTelefono": "+52 55 5550 2013",
+    "direccion": "Calle Ermita Iztapalapa 822, Col. San Miguel, CDMX",
+    "lat": 19.3566,
+    "lng": -99.0921,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "entregado",
+    "ventanaEntrega": "12:00–15:00",
+    "promesaEntrega": "2026-12-10T02:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000136-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000136-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3486,
+        "longitud": -99.0981,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3486,
+          "lng": -99.0981
+        }
+      },
+      {
+        "id": "RP-000136-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3566,
+        "longitud": -99.0921,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 107,
+          "lat": 19.3566,
+          "lng": -99.0921
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 59,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "zona_historial",
+          "descripcion": "Zona con tasa histórica de incidencias elevada.",
+          "peso": 59,
+          "detectadaEn": "2026-12-09T20:25:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000137",
+    "seller": "Mercado del Centro",
+    "destinatario": "Alma Escobar",
+    "destinatarioTelefono": "+52 55 5550 2014",
+    "direccion": "Av. Rojo Gómez 115, Col. Leyes de Reforma, Iztapalapa, CDMX",
+    "lat": 19.3762,
+    "lng": -99.0674,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T03:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000137-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000137-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3682,
+        "longitud": -99.0734,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3682,
+          "lng": -99.0734
+        }
+      },
+      {
+        "id": "RP-000137-ev-3",
+        "fecha": "2026-12-09T19:40:00.000Z",
+        "timestamp": "2026-12-09T19:40:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "No se pudo completar la entrega en el primer intento.",
+        "latitud": 19.3762,
+        "longitud": -99.0674,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3762,
+          "lng": -99.0674
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 64,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "ruta_cargada",
+          "descripcion": "Carga de ruta y ventana de entrega ajustada.",
+          "peso": 64,
+          "detectadaEn": "2026-12-09T19:40:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T19:40:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000138",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Thiago Cárdenas",
+    "destinatarioTelefono": "+52 55 5550 2015",
+    "direccion": "Calle 5 de Mayo 47, Barrio San Lucas, Iztapalapa, CDMX",
+    "lat": 19.3589,
+    "lng": -99.0981,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "entregado",
+    "ventanaEntrega": "12:00–15:00",
+    "promesaEntrega": "2026-12-09T23:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000138-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000138-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3509,
+        "longitud": -99.1041,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3509,
+          "lng": -99.1041
+        }
+      },
+      {
+        "id": "RP-000138-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3589,
+        "longitud": -99.0981,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 74,
+          "lat": 19.3589,
+          "lng": -99.0981
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 44,
+      "nivel": "medio",
+      "senales": [
+        {
+          "tipo": "intento_fallido",
+          "descripcion": "Un intento de entrega no completado.",
+          "peso": 44,
+          "detectadaEn": "2026-12-09T20:25:00.000Z"
+        }
+      ],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000139",
+    "seller": "Casa Nopal",
+    "destinatario": "Elisa Robles",
+    "destinatarioTelefono": "+52 55 5550 2016",
+    "direccion": "Av. Javier Rojo Gómez 1870, Col. Sideral, Iztapalapa, CDMX",
+    "lat": 19.3284,
+    "lng": -99.0747,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-10T02:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000139-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000139-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3204,
+        "longitud": -99.08070000000001,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3204,
+          "lng": -99.08070000000001
+        }
+      },
+      {
+        "id": "RP-000139-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3284,
+        "longitud": -99.0747,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 85,
+          "lat": 19.3284,
+          "lng": -99.0747
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 13,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000140",
+    "seller": "Mercado del Centro",
+    "destinatario": "Nicolás Lara",
+    "destinatarioTelefono": "+52 55 5550 2017",
+    "direccion": "Calle Pípila 203, Col. Santa María Aztahuacán, CDMX",
+    "lat": 19.3502,
+    "lng": -99.0218,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T03:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000140-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000140-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.342200000000002,
+        "longitud": -99.0278,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.342200000000002,
+          "lng": -99.0278
+        }
+      },
+      {
+        "id": "RP-000140-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3502,
+        "longitud": -99.0218,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 96,
+          "lat": 19.3502,
+          "lng": -99.0218
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 18,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000141",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Abril Fuentes",
+    "destinatarioTelefono": "+52 55 5550 2018",
+    "direccion": "Calle Pedro Moreno 684, Col. Americana, Guadalajara",
+    "lat": 20.6751,
+    "lng": -103.3561,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-09T22:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000141-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000141-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.6671,
+        "longitud": -103.3621,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6671,
+          "lng": -103.3621
+        }
+      },
+      {
+        "id": "RP-000141-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.6751,
+        "longitud": -103.3561,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 107,
+          "lat": 20.6751,
+          "lng": -103.3561
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 23,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000142",
+    "seller": "Casa Nopal",
+    "destinatario": "Samuel Ibarra",
+    "destinatarioTelefono": "+52 55 5550 2019",
+    "direccion": "Av. Juárez 412, Zona Centro, Guadalajara",
+    "lat": 20.6748,
+    "lng": -103.3459,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-09T23:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000142-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000142-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.666800000000002,
+        "longitud": -103.3519,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.666800000000002,
+          "lng": -103.3519
+        }
+      },
+      {
+        "id": "RP-000142-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.6748,
+        "longitud": -103.3459,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 118,
+          "lat": 20.6748,
+          "lng": -103.3459
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 28,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000143",
+    "seller": "Mercado del Centro",
+    "destinatario": "Renata Lozano",
+    "destinatarioTelefono": "+52 55 5550 2020",
+    "direccion": "Calle Libertad 1532, Col. Americana, Guadalajara",
+    "lat": 20.6712,
+    "lng": -103.3594,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T00:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000143-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000143-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.6632,
+        "longitud": -103.3654,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6632,
+          "lng": -103.3654
+        }
+      },
+      {
+        "id": "RP-000143-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.6712,
+        "longitud": -103.3594,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 74,
+          "lat": 20.6712,
+          "lng": -103.3594
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 8,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000144",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Iván Carrillo",
+    "destinatarioTelefono": "+52 55 5550 2021",
+    "direccion": "Calle Garibaldi 928, Col. Artesanos, Guadalajara",
+    "lat": 20.6823,
+    "lng": -103.3421,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-10T01:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000144-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000144-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.674300000000002,
+        "longitud": -103.3481,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.674300000000002,
+          "lng": -103.3481
+        }
+      },
+      {
+        "id": "RP-000144-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.6823,
+        "longitud": -103.3421,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 85,
+          "lat": 20.6823,
+          "lng": -103.3421
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 13,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000145",
+    "seller": "Casa Nopal",
+    "destinatario": "Luna Aguilar",
+    "destinatarioTelefono": "+52 55 5550 2022",
+    "direccion": "Av. Hidalgo 1775, Col. Ladrón de Guevara, Guadalajara",
+    "lat": 20.6861,
+    "lng": -103.3662,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-10T02:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000145-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000145-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.6781,
+        "longitud": -103.3722,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6781,
+          "lng": -103.3722
+        }
+      },
+      {
+        "id": "RP-000145-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.6861,
+        "longitud": -103.3662,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 96,
+          "lat": 20.6861,
+          "lng": -103.3662
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 18,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000146",
+    "seller": "Mercado del Centro",
+    "destinatario": "Diego Nájera",
+    "destinatarioTelefono": "+52 55 5550 2023",
+    "direccion": "Calle Pavo 221, Zona Centro, Guadalajara",
+    "lat": 20.6704,
+    "lng": -103.3501,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T03:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000146-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000146-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.6624,
+        "longitud": -103.3561,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6624,
+          "lng": -103.3561
+        }
+      },
+      {
+        "id": "RP-000146-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.6704,
+        "longitud": -103.3501,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 107,
+          "lat": 20.6704,
+          "lng": -103.3501
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 23,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000147",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Emilia Padilla",
+    "destinatarioTelefono": "+52 55 5550 2024",
+    "direccion": "Av. Patria 1890, Col. Jardines Universidad, Zapopan",
+    "lat": 20.7038,
+    "lng": -103.4147,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-09T22:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000147-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000147-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.695800000000002,
+        "longitud": -103.4207,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.695800000000002,
+          "lng": -103.4207
+        }
+      },
+      {
+        "id": "RP-000147-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7038,
+        "longitud": -103.4147,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 118,
+          "lat": 20.7038,
+          "lng": -103.4147
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 28,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000148",
+    "seller": "Casa Nopal",
+    "destinatario": "Tomás Ceballos",
+    "destinatarioTelefono": "+52 55 5550 2025",
+    "direccion": "Calle Santa Esther 143, Col. Santa Margarita, Zapopan",
+    "lat": 20.7332,
+    "lng": -103.4259,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-09T23:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000148-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000148-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7252,
+        "longitud": -103.4319,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7252,
+          "lng": -103.4319
+        }
+      },
+      {
+        "id": "RP-000148-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7332,
+        "longitud": -103.4259,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 74,
+          "lat": 20.7332,
+          "lng": -103.4259
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 8,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000149",
+    "seller": "Mercado del Centro",
+    "destinatario": "Inés Valdés",
+    "destinatarioTelefono": "+52 55 5550 2026",
+    "direccion": "Av. Valle de Atemajac 2280, Col. La Tuzanía, Zapopan",
+    "lat": 20.7394,
+    "lng": -103.4381,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T00:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000149-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000149-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7314,
+        "longitud": -103.4441,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7314,
+          "lng": -103.4441
+        }
+      },
+      {
+        "id": "RP-000149-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7394,
+        "longitud": -103.4381,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 85,
+          "lat": 20.7394,
+          "lng": -103.4381
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 13,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000150",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Gael Navarro",
+    "destinatarioTelefono": "+52 55 5550 2027",
+    "direccion": "Calle Servidor Público 112, Col. Puerta del Valle, Zapopan",
+    "lat": 20.7463,
+    "lng": -103.4122,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-10T01:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000150-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000150-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.738300000000002,
+        "longitud": -103.4182,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.738300000000002,
+          "lng": -103.4182
+        }
+      },
+      {
+        "id": "RP-000150-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7463,
+        "longitud": -103.4122,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 96,
+          "lat": 20.7463,
+          "lng": -103.4122
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 18,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000151",
+    "seller": "Casa Nopal",
+    "destinatario": "Sara Olmedo",
+    "destinatarioTelefono": "+52 55 5550 2028",
+    "direccion": "Av. Federalistas 1560, Col. La Cima, Zapopan",
+    "lat": 20.7527,
+    "lng": -103.4316,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-10T02:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000151-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000151-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7447,
+        "longitud": -103.4376,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7447,
+          "lng": -103.4376
+        }
+      },
+      {
+        "id": "RP-000151-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7527,
+        "longitud": -103.4316,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 107,
+          "lat": 20.7527,
+          "lng": -103.4316
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 23,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000152",
+    "seller": "Mercado del Centro",
+    "destinatario": "Adrián Cuevas",
+    "destinatarioTelefono": "+52 55 5550 2029",
+    "direccion": "Calle Arco de la Estrella 512, Col. Arcos de Zapopan",
+    "lat": 20.7591,
+    "lng": -103.3978,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T03:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000152-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000152-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 20.7511,
+        "longitud": -103.4038,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.7511,
+          "lng": -103.4038
+        }
+      },
+      {
+        "id": "RP-000152-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 20.7591,
+        "longitud": -103.3978,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 118,
+          "lat": 20.7591,
+          "lng": -103.3978
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 28,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000153",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Noa Peralta",
+    "destinatarioTelefono": "+52 55 5550 2030",
+    "direccion": "Av. Tláhuac 5380, Col. Los Olivos, Iztapalapa, CDMX",
+    "lat": 19.3034,
+    "lng": -99.0618,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-09T22:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000153-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000153-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.2954,
+        "longitud": -99.0678,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.2954,
+          "lng": -99.0678
+        }
+      },
+      {
+        "id": "RP-000153-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3034,
+        "longitud": -99.0618,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 74,
+          "lat": 19.3034,
+          "lng": -99.0618
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 8,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000154",
+    "seller": "Casa Nopal",
+    "destinatario": "Marina Vela",
+    "destinatarioTelefono": "+52 55 5550 2031",
+    "direccion": "Calle Ermita Iztapalapa 822, Col. San Miguel, CDMX",
+    "lat": 19.3566,
+    "lng": -99.0921,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-09T23:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000154-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000154-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3486,
+        "longitud": -99.0981,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3486,
+          "lng": -99.0981
+        }
+      },
+      {
+        "id": "RP-000154-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3566,
+        "longitud": -99.0921,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 85,
+          "lat": 19.3566,
+          "lng": -99.0921
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 13,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000155",
+    "seller": "Mercado del Centro",
+    "destinatario": "Hugo Becerra",
+    "destinatarioTelefono": "+52 55 5550 2032",
+    "direccion": "Av. Rojo Gómez 115, Col. Leyes de Reforma, Iztapalapa, CDMX",
+    "lat": 19.3762,
+    "lng": -99.0674,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T00:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000155-ev-1",
+        "fecha": "2026-12-09T13:45:00.000Z",
+        "timestamp": "2026-12-09T13:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000155-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3682,
+        "longitud": -99.0734,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3682,
+          "lng": -99.0734
+        }
+      },
+      {
+        "id": "RP-000155-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3762,
+        "longitud": -99.0674,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 96,
+          "lat": 19.3762,
+          "lng": -99.0674
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 18,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000156",
+    "seller": "Tienda Demo MX",
+    "destinatario": "Zoe Santillán",
+    "destinatarioTelefono": "+52 55 5550 2033",
+    "direccion": "Calle 5 de Mayo 47, Barrio San Lucas, Iztapalapa, CDMX",
+    "lat": 19.3589,
+    "lng": -99.0981,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "15:00–17:00",
+    "promesaEntrega": "2026-12-10T01:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000156-ev-1",
+        "fecha": "2026-12-09T14:45:00.000Z",
+        "timestamp": "2026-12-09T14:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000156-ev-2",
+        "fecha": "2026-12-09T16:35:00.000Z",
+        "timestamp": "2026-12-09T16:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3509,
+        "longitud": -99.1041,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3509,
+          "lng": -99.1041
+        }
+      },
+      {
+        "id": "RP-000156-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3589,
+        "longitud": -99.0981,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 107,
+          "lat": 19.3589,
+          "lng": -99.0981
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 23,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000157",
+    "seller": "Casa Nopal",
+    "destinatario": "Pablo Macías",
+    "destinatarioTelefono": "+52 55 5550 2034",
+    "direccion": "Av. Javier Rojo Gómez 1870, Col. Sideral, Iztapalapa, CDMX",
+    "lat": 19.3284,
+    "lng": -99.0747,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-04",
+    "estado": "en_camino",
+    "ventanaEntrega": "16:00–18:00",
+    "promesaEntrega": "2026-12-10T02:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000157-ev-1",
+        "fecha": "2026-12-09T15:45:00.000Z",
+        "timestamp": "2026-12-09T15:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000157-ev-2",
+        "fecha": "2026-12-09T17:35:00.000Z",
+        "timestamp": "2026-12-09T17:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.3204,
+        "longitud": -99.08070000000001,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3204,
+          "lng": -99.08070000000001
+        }
+      },
+      {
+        "id": "RP-000157-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3284,
+        "longitud": -99.0747,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": true,
+          "segundosParada": 118,
+          "lat": 19.3284,
+          "lng": -99.0747
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 28,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  },
+  {
+    "id": "RP-000158",
+    "seller": "Mercado del Centro",
+    "destinatario": "Lía Barrera",
+    "destinatarioTelefono": "+52 55 5550 2035",
+    "direccion": "Calle Pípila 203, Col. Santa María Aztahuacán, CDMX",
+    "lat": 19.3502,
+    "lng": -99.0218,
+    "zonaId": "zona-cdmx-iztapalapa",
+    "repartidorId": "rep-05",
+    "estado": "en_camino",
+    "ventanaEntrega": "17:00–19:00",
+    "promesaEntrega": "2026-12-10T03:00:00.000Z",
+    "eventos": [
+      {
+        "id": "RP-000158-ev-1",
+        "fecha": "2026-12-09T16:45:00.000Z",
+        "timestamp": "2026-12-09T16:45:00.000Z",
+        "tipo": "escaneo_hub",
+        "descripcion": "Paquete escaneado en centro de distribución.",
+        "latitud": 19.3574,
+        "longitud": -99.0924,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.3574,
+          "lng": -99.0924
+        }
+      },
+      {
+        "id": "RP-000158-ev-2",
+        "fecha": "2026-12-09T18:35:00.000Z",
+        "timestamp": "2026-12-09T18:35:00.000Z",
+        "tipo": "salida_ruta",
+        "descripcion": "Paquete salió a ruta de entrega.",
+        "latitud": 19.342200000000002,
+        "longitud": -99.0278,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 19.342200000000002,
+          "lng": -99.0278
+        }
+      },
+      {
+        "id": "RP-000158-ev-3",
+        "fecha": "2026-12-09T20:25:00.000Z",
+        "timestamp": "2026-12-09T20:25:00.000Z",
+        "tipo": "entregado",
+        "descripcion": "Entrega confirmada en domicilio.",
+        "latitud": 19.3502,
+        "longitud": -99.0218,
+        "datos": {
+          "foto": true,
+          "codigo": true,
+          "firma": false,
+          "segundosParada": 74,
+          "lat": 19.3502,
+          "lng": -99.0218
+        }
+      }
+    ],
+    "resultadoScore": {
+      "puntaje": 8,
+      "nivel": "normal",
+      "senales": [],
+      "actualizadoEn": "2026-12-09T20:25:00.000Z"
+    },
+    "accionesSugeridas": []
+  }
 ]

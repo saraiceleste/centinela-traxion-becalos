@@ -1,5 +1,72 @@
 [
-  { "id": "rep-01", "nombre": "Diego Hernández", "telefono": "+52 55 0000 1001", "zonaId": "zona-sur", "disponibilidad": "en_ruta" },
-  { "id": "rep-02", "nombre": "Lucía Pérez", "telefono": "+52 55 0000 1002", "zonaId": "zona-centro", "disponibilidad": "en_ruta" },
-  { "id": "rep-03", "nombre": "Jorge Castillo", "telefono": "+52 55 0000 1003", "zonaId": "zona-sur", "disponibilidad": "disponible" }
+  {
+    "id": "rep-01",
+    "nombre": "Nadia Salgado",
+    "telefono": "+52 33 5550 0101",
+    "zonaId": "zona-gdl-centro",
+    "disponibilidad": "en_ruta",
+    "paradasAsignadas": 12,
+    "paradasCompletadas": 7,
+    "tasaIncidencias": 0.04,
+    "ubicacionActual": {
+      "lat": 20.6742,
+      "lng": -103.3511
+    }
+  },
+  {
+    "id": "rep-02",
+    "nombre": "Emilio Cárdenas",
+    "telefono": "+52 33 5550 0102",
+    "zonaId": "zona-gdl-centro",
+    "disponibilidad": "en_ruta",
+    "paradasAsignadas": 10,
+    "paradasCompletadas": 6,
+    "tasaIncidencias": 0.08,
+    "ubicacionActual": {
+      "lat": 20.6818,
+      "lng": -103.3396
+    }
+  },
+  {
+    "id": "rep-03",
+    "nombre": "Renata Villaseñor",
+    "telefono": "+52 33 5550 0103",
+    "zonaId": "zona-zapopan-norte",
+    "disponibilidad": "en_ruta",
+    "paradasAsignadas": 14,
+    "paradasCompletadas": 8,
+    "tasaIncidencias": 0.12,
+    "ubicacionActual": {
+      "lat": 20.7481,
+      "lng": -103.3982
+    }
+  },
+  {
+    "id": "rep-04",
+    "nombre": "Gael Montoya",
+    "telefono": "+52 55 5550 0104",
+    "zonaId": "zona-cdmx-iztapalapa",
+    "disponibilidad": "en_ruta",
+    "paradasAsignadas": 11,
+    "paradasCompletadas": 5,
+    "tasaIncidencias": 0.05,
+    "ubicacionActual": {
+      "lat": 19.3612,
+      "lng": -99.1011
+    }
+  },
+  {
+    "id": "rep-05",
+    "nombre": "Ximena Téllez",
+    "telefono": "+52 55 5550 0105",
+    "zonaId": "zona-cdmx-iztapalapa",
+    "disponibilidad": "disponible",
+    "paradasAsignadas": 9,
+    "paradasCompletadas": 6,
+    "tasaIncidencias": 0.03,
+    "ubicacionActual": {
+      "lat": 19.3508,
+      "lng": -99.0847
+    }
+  }
 ]
