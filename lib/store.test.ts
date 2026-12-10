@@ -20,6 +20,41 @@ describe('estado simulado Centinela', () => {
     }
   })
 
+  it('reasigna una parada y registra respuestas en la conversación y el envío', () => {
+    const inicial = useCentinelaStore.getState()
+    try {
+      const envio = inicial.envios.find((item) => item.repartidorId === 'rep-01' && item.estado !== 'entregado')!
+      const scoreAntes = envio.resultadoScore.score
+      inicial.reasignarParada(envio.id, 'rep-02')
+      const reasignado = useCentinelaStore.getState()
+      expect(reasignado.envios.find((item) => item.id === envio.id)?.repartidorId).toBe('rep-02')
+      expect(reasignado.envios.find((item) => item.id === envio.id)?.eventos.at(-1)?.tipo).toBe('parada_reasignada')
+      expect(reasignado.repartidores.find((item) => item.id === 'rep-01')?.paradasAsignadas).toBe(inicial.repartidores[0].paradasAsignadas - 1)
+      reasignado.responderWhatsApp(envio.id, 'Confirmar')
+      const respondido = useCentinelaStore.getState()
+      expect(respondido.envios.find((item) => item.id === envio.id)?.eventos.at(-1)?.tipo).toBe('confirmacion_ventana')
+      expect(respondido.mensajesWhatsApp.at(-1)?.texto).toBe('Confirmar')
+      expect(respondido.envios.find((item) => item.id === envio.id)?.resultadoScore.score).toBeLessThanOrEqual(scoreAntes)
+    } finally {
+      useCentinelaStore.setState(inicial, true)
+    }
+  })
+
+  it('reinicia mensajes, carga y respuestas al estado demo precargado', () => {
+    const inicial = useCentinelaStore.getState()
+    try {
+      inicial.responderWhatsApp(inicial.envios[0].id, 'Reprogramar')
+      useCentinelaStore.getState().reiniciarDemo()
+      const reiniciado = useCentinelaStore.getState()
+      expect(reiniciado.envios).toHaveLength(36)
+      expect(reiniciado.mensajesWhatsApp).toHaveLength(0)
+      expect(reiniciado.accionesEjecutadas).toHaveLength(0)
+      expect(reiniciado.casosTomados).toHaveLength(0)
+    } finally {
+      useCentinelaStore.setState(inicial, true)
+    }
+  })
+
   it('ejecuta una acción, registra la hora, mitiga la señal y actualiza el ahorro', () => {
     const inicial = useCentinelaStore.getState()
     try {

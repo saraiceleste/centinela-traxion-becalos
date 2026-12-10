@@ -8,7 +8,7 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 
 export const metadata: Metadata = {
   title: 'Centinela Traxion | Torre de control',
-  description: 'Torre de control de última milla con score de riesgo, filtros, trazabilidad y acciones preventivas para envíos.',
+  description: 'Demo de última milla: score de riesgo, mapa de coordinación, WhatsApp simulado y cola priorizada de soporte.',
   applicationName: 'Centinela Traxion',
 }
 

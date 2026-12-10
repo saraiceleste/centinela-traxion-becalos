@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
+@import 'leaflet/dist/leaflet.css';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -41,6 +42,10 @@
 }
 
 .risk-rise-animation { animation: risk-rise 1.1s ease-out; }
+
+.centinela-map-marker { border: 0; background: transparent; }
+.centinela-map-marker span { display: grid; width: 34px; height: 34px; place-items: center; border: 2px solid white; border-radius: 9999px; color: white; font: 700 11px/1 var(--font-geist-sans), sans-serif; box-shadow: 0 2px 8px rgb(0 0 0 / 30%); }
+.leaflet-container { font-family: var(--font-geist-sans), sans-serif; }
 
 @media (prefers-reduced-motion: reduce) {
   .risk-rise-animation { animation: none; }

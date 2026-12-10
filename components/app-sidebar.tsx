@@ -2,7 +2,9 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { Activity, Headset, LayoutDashboard, MessageCircle, Truck } from 'lucide-react'
+import { Activity, Headset, LayoutDashboard, MessageCircle, RotateCcw, Truck } from 'lucide-react'
+import { Button } from '@/components/ui/button'
+import { useCentinelaStore } from '@/lib/store'
 
 const navigation = [
   { href: '/', label: 'Torre de control', icon: LayoutDashboard },
@@ -14,6 +16,7 @@ const navigation = [
 // La navegación marca la ruta actual y conserva enlaces accesibles con teclado.
 export function AppSidebar() {
   const pathname = usePathname()
+  const reiniciarDemo = useCentinelaStore((estado) => estado.reiniciarDemo)
 
   return (
     <aside className="flex w-full shrink-0 flex-col border-b border-border bg-card px-5 py-5 md:min-h-screen md:w-64 md:border-r md:border-b-0 md:px-4 md:py-7">
@@ -26,6 +29,7 @@ export function AppSidebar() {
           <span className="text-xs text-muted-foreground">TRAXION · última milla</span>
         </span>
       </Link>
+      <Button type="button" variant="outline" size="sm" onClick={reiniciarDemo} className="mb-5 justify-start gap-2"><RotateCcw data-icon="inline-start" /> Reiniciar demo</Button>
       <p className="mb-2 px-3 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">Operación</p>
       <nav aria-label="Navegación principal" className="flex gap-2 overflow-x-auto md:flex-col">
         {navigation.map(({ href, label, icon: Icon }) => {
