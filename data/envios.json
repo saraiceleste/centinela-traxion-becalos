@@ -18,7 +18,7 @@
         "fecha": "2026-12-09T07:00:00.000Z",
         "timestamp": "2026-12-09T07:00:00.000Z",
         "tipo": "escaneo_hub",
-        "descripcion": "Ingreso al hub de distribución; sin escaneo posterior desde entonces.",
+        "descripcion": "Ingreso al hub de distribución; sin escaneo operativo posterior desde entonces.",
         "latitud": 20.6767,
         "longitud": -103.3475,
         "datos": {
@@ -28,6 +28,60 @@
           "segundosParada": 0,
           "lat": 20.6767,
           "lng": -103.3475
+        }
+      },
+      {
+        "id": "RP-000123-ev-q1",
+        "fecha": "2026-12-09T19:10:00.000Z",
+        "timestamp": "2026-12-09T19:10:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "El destinatario consultó el rastreo mientras el paquete sigue en hub.",
+        "latitud": 20.6751,
+        "longitud": -103.3561,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6751,
+          "lng": -103.3561,
+          "origen": "portal_cliente"
+        }
+      },
+      {
+        "id": "RP-000123-ev-q2",
+        "fecha": "2026-12-09T19:40:00.000Z",
+        "timestamp": "2026-12-09T19:40:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "El destinatario consultó el rastreo mientras el paquete sigue en hub.",
+        "latitud": 20.6751,
+        "longitud": -103.3561,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6751,
+          "lng": -103.3561,
+          "origen": "portal_cliente"
+        }
+      },
+      {
+        "id": "RP-000123-ev-q3",
+        "fecha": "2026-12-09T20:10:00.000Z",
+        "timestamp": "2026-12-09T20:10:00.000Z",
+        "tipo": "consulta_rastreo",
+        "descripcion": "El destinatario consultó el rastreo mientras el paquete sigue en hub.",
+        "latitud": 20.6751,
+        "longitud": -103.3561,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6751,
+          "lng": -103.3561,
+          "origen": "portal_cliente"
         }
       }
     ],
@@ -39,10 +93,10 @@
           "tipo": "inactividad",
           "descripcion": "Sin escaneo durante 14 horas y promesa para hoy.",
           "peso": 78,
-          "detectadaEn": "2026-12-09T07:00:00.000Z"
+          "detectadaEn": "2026-12-09T20:10:00.000Z"
         }
       ],
-      "actualizadoEn": "2026-12-09T07:00:00.000Z"
+      "actualizadoEn": "2026-12-09T20:10:00.000Z"
     },
     "accionesSugeridas": [
       {
@@ -104,6 +158,23 @@
       },
       {
         "id": "RP-000124-ev-3",
+        "fecha": "2026-12-09T19:30:00.000Z",
+        "timestamp": "2026-12-09T19:30:00.000Z",
+        "tipo": "intento_fallido",
+        "descripcion": "Primer intento no completado; entrega marcada como resuelta después.",
+        "latitud": 20.6748,
+        "longitud": -103.3459,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6748,
+          "lng": -103.3459
+        }
+      },
+      {
+        "id": "RP-000124-ev-4",
         "fecha": "2026-12-09T20:40:00.000Z",
         "timestamp": "2026-12-09T20:40:00.000Z",
         "tipo": "entregado",
@@ -118,6 +189,24 @@
           "lat": 20.678,
           "lng": -103.3433
         }
+      },
+      {
+        "id": "RP-000124-ev-5",
+        "fecha": "2026-12-09T20:50:00.000Z",
+        "timestamp": "2026-12-09T20:50:00.000Z",
+        "tipo": "clic_soporte",
+        "descripcion": "El destinatario abrió el canal de soporte por la confirmación de entrega.",
+        "latitud": 20.6748,
+        "longitud": -103.3459,
+        "datos": {
+          "foto": false,
+          "codigo": false,
+          "firma": false,
+          "segundosParada": 0,
+          "lat": 20.6748,
+          "lng": -103.3459,
+          "canal": "centro_ayuda"
+        }
       }
     ],
     "resultadoScore": {
@@ -128,10 +217,10 @@
           "tipo": "entrega_dudosa",
           "descripcion": "Entrega sin evidencia suficiente y geolocalización distante.",
           "peso": 82,
-          "detectadaEn": "2026-12-09T20:40:00.000Z"
+          "detectadaEn": "2026-12-09T20:50:00.000Z"
         }
       ],
-      "actualizadoEn": "2026-12-09T20:40:00.000Z"
+      "actualizadoEn": "2026-12-09T20:50:00.000Z"
     },
     "accionesSugeridas": [
       {

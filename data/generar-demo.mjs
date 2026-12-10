@@ -64,11 +64,14 @@ const envios = nombres.map((destinatario, index) => {
   const eventos = []
 
   if (index === 0) {
-    eventos.push(crearEvento(`${id}-ev-1`, 'escaneo_hub', 'Ingreso al hub de distribución; sin escaneo posterior desde entonces.', 14, 0, zona.lat, zona.lng))
+    eventos.push(crearEvento(`${id}-ev-1`, 'escaneo_hub', 'Ingreso al hub de distribución; sin escaneo operativo posterior desde entonces.', 14, 0, zona.lat, zona.lng))
+    for (let query = 0; query < 3; query++) eventos.push(crearEvento(`${id}-ev-q${query + 1}`, 'consulta_rastreo', 'El destinatario consultó el rastreo mientras el paquete sigue en hub.', 1, 50 - query * 30, lat, lng, { origen: 'portal_cliente' }))
   } else if (index === 1) {
     eventos.push(crearEvento(`${id}-ev-1`, 'escaneo_hub', 'Paquete recibido en hub.', 4, 10, zona.lat, zona.lng))
     eventos.push(crearEvento(`${id}-ev-2`, 'salida_ruta', 'Repartidor inició recorrido.', 2, 30, lat - 0.003, lng - 0.003))
-    eventos.push(crearEvento(`${id}-ev-3`, 'entregado', 'Entrega registrada; ubicación de cierre a aproximadamente 400 m del domicilio.', 0, 20, lat + 0.0032, lng + 0.0026, { foto: false, codigo: false, firma: false, segundosParada: 12 }))
+    eventos.push(crearEvento(`${id}-ev-3`, 'intento_fallido', 'Primer intento no completado; entrega marcada como resuelta después.', 1, 30, lat, lng))
+    eventos.push(crearEvento(`${id}-ev-4`, 'entregado', 'Entrega registrada; ubicación de cierre a aproximadamente 400 m del domicilio.', 0, 20, lat + 0.0032, lng + 0.0026, { foto: false, codigo: false, firma: false, segundosParada: 12 }))
+    eventos.push(crearEvento(`${id}-ev-5`, 'clic_soporte', 'El destinatario abrió el canal de soporte por la confirmación de entrega.', 0, 10, lat, lng, { canal: 'centro_ayuda' }))
   } else if (index === 2) {
     eventos.push(crearEvento(`${id}-ev-1`, 'escaneo_hub', 'Paquete recibido en hub.', 5, 0, zona.lat, zona.lng))
     eventos.push(crearEvento(`${id}-ev-2`, 'salida_ruta', 'Salida a ruta confirmada.', 3, 20, lat - 0.006, lng - 0.004))

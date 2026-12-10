@@ -17,6 +17,7 @@ export interface EventoRastreo {
     codigo?: boolean
     firma?: boolean
     segundosParada?: number
+    cierresEnRafaga?: number
     [clave: string]: string | number | boolean | undefined
   }
 }
@@ -43,6 +44,7 @@ export interface Zona {
   tasaHistoricaIncidencias: number
 }
 
+/** Señal legada usada en datos existentes y componentes de detalle. */
 export interface Senal {
   tipo: string
   descripcion: string
@@ -50,19 +52,34 @@ export interface Senal {
   detectadaEn: string
 }
 
+/** Señal explicable producida por el motor de riesgo. */
+export interface SenalScore extends Senal {
+  id: string
+  nombre: string
+  puntos: number
+  razon: string
+}
+
 export interface ResultadoScore {
+  score: number
   puntaje: number
   nivel: NivelRiesgo
-  senales: Senal[]
+  senales: SenalScore[]
   actualizadoEn: string
 }
+
+export type EjecutorAccion = 'auto' | 'coordinador' | 'soporte'
+export type CanalAccion = 'llamada' | 'whatsapp' | 'coordinador' | 'dashboard' | 'portal' | 'sistema' | 'correo'
 
 export interface AccionSugerida {
   id: string
   titulo: string
   descripcion: string
   prioridad: NivelRiesgo
-  canal: 'llamada' | 'whatsapp' | 'coordinador'
+  canal: CanalAccion
+  ejecutor: EjecutorAccion
+  plantillaMensaje: string
+  impactoEsperado: string
 }
 
 export interface Envio {
@@ -81,4 +98,35 @@ export interface Envio {
   eventos: EventoRastreo[]
   resultadoScore: ResultadoScore
   accionesSugeridas: AccionSugerida[]
+}
+
+export interface CierrePuntoReciente {
+  lat: number
+  lng: number
+  timestamp: string
+}
+
+export interface ContextoScore {
+  zona?: Zona
+  repartidor?: Repartidor
+  zonas?: Zona[]
+  repartidores?: Repartidor[]
+  etaProyectada?: Date | string
+  paradasPendientes?: number
+  minutosPromedioPorParada?: number
+  horasRestantesTurno?: number
+  hubNombre?: string
+  cierresEnRafaga?: number
+  cierresRecientesMismoPunto?: CierrePuntoReciente[]
+}
+
+export interface AccionEjecutada {
+  id: string
+  envioId: string
+  accionId: string
+  titulo: string
+  ejecutor: EjecutorAccion
+  canal: CanalAccion
+  ejecutadaEn: string
+  incidenciaEvitada: boolean
 }

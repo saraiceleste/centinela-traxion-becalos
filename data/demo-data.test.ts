@@ -30,9 +30,10 @@ describe('datos simulados Centinela Redpack', () => {
 
   it('incluye los tres casos de riesgo prioritarios', () => {
     const estancado = enviosTipados.find(({ resultadoScore }) => resultadoScore.senales.some(({ tipo }) => tipo === 'inactividad'))!
-    expect(estancado.eventos).toHaveLength(1)
-    expect(estancado.eventos[0].tipo).toBe('escaneo_hub')
-    expect(AHORA_SIMULADO.getTime() - new Date(estancado.eventos[0].timestamp).getTime()).toBe(14 * 60 * 60 * 1000)
+    const escaneosHub = estancado.eventos.filter(({ tipo }) => tipo === 'escaneo_hub')
+    expect(escaneosHub).toHaveLength(1)
+    expect(AHORA_SIMULADO.getTime() - new Date(escaneosHub[0].timestamp).getTime()).toBe(14 * 60 * 60 * 1000)
+    expect(estancado.eventos.filter(({ tipo }) => tipo === 'consulta_rastreo')).toHaveLength(3)
     expect(new Date(estancado.promesaEntrega).toLocaleDateString('en-US', { timeZone: 'America/Mexico_City' })).toBe(AHORA_SIMULADO.toLocaleDateString('en-US', { timeZone: 'America/Mexico_City' }))
 
     const dudoso = enviosTipados.find(({ resultadoScore }) => resultadoScore.senales.some(({ tipo }) => tipo === 'entrega_dudosa'))!
