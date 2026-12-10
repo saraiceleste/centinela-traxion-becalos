@@ -80,6 +80,7 @@ export interface AccionSugerida {
   ejecutor: EjecutorAccion
   plantillaMensaje: string
   impactoEsperado: string
+  estado?: 'pendiente' | 'ejecutada'
 }
 
 export interface Envio {

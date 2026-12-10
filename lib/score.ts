@@ -57,7 +57,7 @@ export function distanciaHaversineMetros(lat1: number, lng1: number, lat2: numbe
   return RADIO_TIERRA_METROS * arcoCentral
 }
 
-function nivelDesdeScore(score: number): NivelRiesgo {
+export function nivelDesdeScore(score: number): NivelRiesgo {
   if (score >= 70) return 'alto'
   if (score >= 40) return 'medio'
   return 'normal'
