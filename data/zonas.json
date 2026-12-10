@@ -1,4 +1,29 @@
 [
-  { "id": "zona-sur", "nombre": "Sur", "ciudad": "Ciudad de México", "nivelCongestion": "medio" },
-  { "id": "zona-centro", "nombre": "Centro", "ciudad": "Ciudad de México", "nivelCongestion": "alto" }
+  {
+    "id": "zona-gdl-centro",
+    "nombre": "Guadalajara Centro",
+    "ciudad": "Guadalajara, Jalisco",
+    "nivelCongestion": "medio",
+    "lat": 20.6767,
+    "lng": -103.3475,
+    "tasaHistoricaIncidencias": 0.09
+  },
+  {
+    "id": "zona-zapopan-norte",
+    "nombre": "Zapopan Norte",
+    "ciudad": "Zapopan, Jalisco",
+    "nivelCongestion": "alto",
+    "lat": 20.7412,
+    "lng": -103.4058,
+    "tasaHistoricaIncidencias": 0.34
+  },
+  {
+    "id": "zona-cdmx-iztapalapa",
+    "nombre": "CDMX Iztapalapa",
+    "ciudad": "Ciudad de México",
+    "nivelCongestion": "medio",
+    "lat": 19.3574,
+    "lng": -99.0924,
+    "tasaHistoricaIncidencias": 0.06
+  }
 ]
